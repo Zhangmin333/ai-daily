@@ -1,0 +1,32 @@
+{
+  "updateTime": "2026-02-28",
+  "news": [
+    {
+      "title": "OpenAI发布GPT-4.5",
+      "summary": "最新版本更会聊天了，理解能力更强，但具体效果还需要实测。",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Claude推出Computer Use功能",
+      "summary": "AI现在能自己操作电脑了，可以帮你点按钮、填表格，像真人一样操作浏览器。",
+      "source": "Anthropic"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "AGI",
+      "english": "Artificial General Intelligence",
+      "desc": "通用人工智能，就是像人一样聪明的AI，能做各种事情，不只会一种"
+    },
+    {
+      "term": "CoT",
+      "english": "Chain of Thought",
+      "desc": "思维链，让AI把思考过程写出来，这样它推理更准确，你也更好理解"
+    },
+    {
+      "term": "RLHF",
+      "english": "Reinforcement Learning from Human Feedback",
+      "desc": "人类反馈强化学习，用人的评价来教AI什么是好回答，什么是坏回答"
+    }
+  ]
+}
